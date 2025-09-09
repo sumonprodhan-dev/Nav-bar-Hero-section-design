@@ -5,7 +5,7 @@
 }
 
 body{
-    font-family: sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 /* top bar start */
@@ -21,7 +21,7 @@ body{
 }
 
 .container{
-    width: 1200px;
+    width: 80%;
     margin: auto;
     display: flex;
     align-items: center;
@@ -188,3 +188,58 @@ body{
 }
 
 /* hero section end */
+
+
+/* doctors section start */
+.doctors-container{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.doctors-content{
+    width: 100%;
+    margin-top: 80px;
+}
+
+.doctors-content h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.dr-content-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dr-content img{
+    width: 380px;
+    height: auto;
+}
+
+.dr-info{
+    background-color: rgba(65, 65, 65, 0.479);
+    width: 380px;
+    height: auto;
+    padding: 40px 30px;
+    margin-top: -20px;
+    text-align: left;
+    color: black;
+}
+
+.dr-info hr{
+    width: 320px;
+    height: 1px;
+    background-color: #ffffff;
+    margin: 10px auto;
+}
+
+.dr-info p{
+    font-size: 16px;
+}
+
+/* doctors section end */
