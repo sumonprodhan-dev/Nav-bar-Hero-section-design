@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 body{
     font-family: 'Poppins', sans-serif;
 }
@@ -12,21 +16,19 @@ body{
 .top-warp{
     width: 100%;
     height: 100vh;
+    background-color: gray;
     background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(img/bg_1.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    
-    
 }
 
-.container{
+.top-container{
     width: 80%;
     margin: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0px 15px;
 }
 
 .top-row{
@@ -37,7 +39,6 @@ body{
     justify-content: space-between;
     margin-top: 20px;
 }
-
 
 .logo a{
     text-decoration: none;
@@ -58,6 +59,12 @@ body{
 .time{
     color: #fff;
     font-size: 16px; 
+}
+.time strong{
+    margin-left: 10px;
+}
+.time strong i{
+    margin-right: 6px;
 }
 
 .top-btn a{
@@ -88,12 +95,20 @@ body{
     justify-content: center;
     margin-top: 20px;
 }
+.nav{
+    position: sticky;
+    top: 0;
+    bottom: 100%;
+    z-index: 999;
+}
 
 .nav-container ul{
     display: flex;
     align-items: center;
     justify-content: space-between;
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .nav-container ul li a{
@@ -113,17 +128,22 @@ body{
 /* top bar end */
 
 
-/* hero section start */
 
+/* hero section start */
+.hero-area{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
 .hero-container{
     width: 100%;
-    height: auto;
+    height: 100%;
     display: flex;
-    align-items: center;
+    align-items:center;
     justify-content: center;
-    margin-top: 20px;
 }
-
 
 .hero-content{
     display: flex;
@@ -131,8 +151,8 @@ body{
     align-items: center;
     justify-content: center;
     width: 100%;
+    height: auto;
     color: #fff;
-    margin-top: 180px;
 }
 
 .hero-content h1{
@@ -190,9 +210,37 @@ body{
 /* hero section end */
 
 
+
+/* top scroll button start  */
+.top-scroll{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 40px;
+    bottom: 50px;
+    cursor: pointer;
+    z-index: 9999;
+}
+.top-scroll a i{
+    font-size: 40px;
+    color: #3498db;
+    transition: all 0.3s ease-in-out;
+}
+.top-scroll a i:hover{
+    color: #3498dbd2;
+}
+/* top scroll button end  */
+
+
+
 /* doctors section start */
 .doctors-container{
-    width: 80%;
+    width: 1200px;
+    height: auto;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -201,10 +249,11 @@ body{
 
 .doctors-content{
     width: 100%;
-    margin-top: 80px;
+    margin: 80px 0px;
 }
 
 .doctors-content h1{
+    font-weight:700;
     font-size: 40px;
     margin-bottom: 20px;
 }
@@ -213,33 +262,153 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 30px;
 }
 
-.dr-content img{
-    width: 380px;
+.dr-content{
+    width: 370px;
     height: auto;
+    background-color: rgba(163, 162, 162, 0.226);
+    border-radius: 0px 0px 8px 8px;
+    background-color: rgb(241, 241, 241);
+}
+
+.dr-item-img img{
+    width: 370px;
+    height: 520px;
 }
 
 .dr-info{
-    background-color: rgba(65, 65, 65, 0.479);
-    width: 380px;
+    width: 370px;
     height: auto;
-    padding: 40px 30px;
-    margin-top: -20px;
     text-align: left;
-    color: black;
+    padding: 20px 25px 35px 25px;
 }
-
-.dr-info hr{
-    width: 320px;
-    height: 1px;
-    background-color: #ffffff;
-    margin: 10px auto;
+.dr-info h2{
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+}
+.dr-info h6{
+    font-weight: normal;
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: rgb(97, 97, 97);
 }
 
 .dr-info p{
-    font-size: 16px;
+    font-size: 14px;
+    color: rgb(97, 97, 97);
+    margin-top: 15px;
 }
 
+.dr-info p i{
+    margin-right: 10px;
+}
 /* doctors section end */
+
+
+
+/* news section start */
+.news{
+    width: 100%;
+    height: auto;
+    background-color: rgb(241, 241, 241);
+}
+
+.news-container{
+    width: 1200px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.news-content{
+    width: 100%;
+    margin: 80px 0px;
+}
+
+.news-title h1{
+    font-size: 40px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.news-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.news-item{
+    width: 370px;
+    height: auto;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.news-img img{
+    width: 370px;
+    height: auto;
+    border-radius: 8px;
+}
+.news-img img:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.news-title-info h5{
+    font-size: 16px;
+    font-weight:normal;
+}
+.news-title-info h1{
+    font-size: 25px;
+    font-weight: 600;
+    margin: 10px 0px;
+}
+.news-title-info h1 a{
+    text-decoration: none;
+    color: #000;
+    transition: all 0.3s ease-in-out;
+}
+.news-title-info h1 a:hover{
+    color: #3498db;
+}
+
+.news-title-info p{
+    font-size: 14px;
+    color: rgb(97, 97, 97);
+    margin-bottom: 20px;
+}
+
+.news-info{
+    padding: 25px;
+}
+
+.news-footer-info{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.news-footer-img img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.news-footer-name h5{
+    font-size: 16px;
+    font-weight: 500;
+}
+.news-footer-name p{
+    font-size: 14px;
+    color: rgb(97, 97, 97);
+}
+/* news section end */
