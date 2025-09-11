@@ -266,11 +266,16 @@ body{
 }
 
 .dr-content{
+    position: relative;
     width: 370px;
     height: auto;
     background-color: rgba(163, 162, 162, 0.226);
     border-radius: 0px 0px 8px 8px;
     background-color: rgb(241, 241, 241);
+    overflow: hidden;
+}
+.dr-content:hover .dr-over-social-icon{
+    top: 55%;
 }
 
 .dr-item-img img{
@@ -288,11 +293,15 @@ body{
     font-size: 24px;
     font-weight: 600;
     color: #000;
+    margin-bottom: 5px;
+}
+.dr-info h2 span{
+    color: #3498db;
 }
 .dr-info h6{
     font-weight: normal;
     font-size: 15px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
     color: rgb(97, 97, 97);
 }
 
@@ -304,6 +313,43 @@ body{
 
 .dr-info p i{
     margin-right: 10px;
+}
+
+.dr-over-social-icon{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 100%;
+    transform: translateX(-50%);
+    transition: all 0.4s ease-in-out;
+}
+.dr-over-social-icon ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.dr-over-social-icon ul li{
+    list-style: none;
+}
+.dr-over-social-icon ul a{
+    text-decoration: none;
+    color: #000;
+    font-size: 25px;
+    transition: all 0.3s ease-in-out;
+}
+.dr-over-social-icon ul a:hover{
+    color: #3498db
+}
+.dr-over-social-icon ul a i{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 50%
 }
 /* doctors section end */
 
